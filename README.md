@@ -9,3 +9,5 @@
 Откройте `index.html` в браузере или запустите любой статический HTTP-сервер в корневой папке проекта.
 
 Репозиторий: https://github.com/lozadesuu/zakrivayuschiy-teg-ad
+
+Опубликованный сайт: https://lozadesuu.github.io/zakrivayuschiy-teg-ad/
